@@ -1,16 +1,25 @@
-## Hi there 👋
+# Good morning, I'm R0dn3yP1ttm4n20
 
-<!--
-**R0dn3yP1ttm4n20/R0dn3yP1ttm4n20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer · Zig
 
-Here are some ideas to get you started:
+> Lifelong learner. CS student 🍃
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 🔭 Currently building a weekend experiment
+- 🌱 Learning Malay and Catalan
+
+### Interests
+
+- Linux
+- databases
+
+### Tech I use
+
+- Rust & WebAssembly
+- R
+- C++ & Python
+- Java & Kotlin
+- JavaScript
+
+_Thanks for reading — feel free to look around._
